@@ -1,18 +1,17 @@
 #include <iostream>
-
-// TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+#include <string>
+#include "Calculator.h"
 
 int main() {
-    // TIP Press <shortcut actionId="RenameElement"/> when your caret is at the <b>lang</b> variable name to see how CLion can help you rename it.
+    std::string expr1 = "1 2 +";
+    std::string expr2 = "1 2 3 * +";
+    std::string expr3 = "2 3 + 3 1 - *";
+    std::string expr4 = "8 2 5 * + 1 3 2 * + 4 - /";
 
-    const auto lang = "C++";
-    std::cout << "Hello and welcome to " << lang << "!\n";
-
-    for (int i = 1; i <= 5; i++) {
-        // TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        std::cout << "i = " << i << std::endl;
-    }
+    std::cout << expr1 << " = " << evaluateRPN(expr1) << std::endl;
+    std::cout << expr2 << " = " << evaluateRPN(expr2) << std::endl;
+    std::cout << expr3 << " = " << evaluateRPN(expr3) << std::endl;
+    std::cout << expr4 << " = " << evaluateRPN(expr4) << std::endl;
 
     return 0;
-    // TIP See CLion help at <a href="https://www.jetbrains.com/help/clion/">jetbrains.com/help/clion/</a>. Also, you can try interactive lessons for CLion by selecting 'Help | Learn IDE Features' from the main menu.
 }
